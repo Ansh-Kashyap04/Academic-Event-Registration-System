@@ -2,7 +2,7 @@
 
 CSE326 Internet Programming, CA1 Project | Team A2O Solutions
 
-**Live website:** https://aaradhy-singh.github.io/Academic-Event-Registration-System/
+**Live website:** https://ansh-kashyap04.github.io/Academic-Event-Registration-System/
 
 ## Problem
 Seminars, workshops and fests are often managed with manual registration and
